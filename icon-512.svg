@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="SaathiRelay">
+  <rect width="512" height="512" rx="64" fill="#dc2626"/>
+  <circle cx="256" cy="180" r="72" fill="#fff"/>
+  <path d="M128 380c0-70 57-128 128-128s128 58 128 128" fill="none" stroke="#fff" stroke-width="28" stroke-linecap="round"/>
+  <path d="M256 260 L320 340 L192 340 Z" fill="#fef08a"/>
+  <circle cx="256" cy="310" r="16" fill="#dc2626"/>
+</svg>

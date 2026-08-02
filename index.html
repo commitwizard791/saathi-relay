@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SaathiRelay — offline-first community emergency assistance relay" />
+  <meta name="theme-color" content="#dc2626" />
+  <title>SaathiRelay — Community Emergency Relay</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icons/icon-192.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div id="sr-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <div class="brand">
+        <img src="icons/icon-192.svg" alt="" width="40" height="40" aria-hidden="true" />
+        <div>
+          <h1>SaathiRelay</h1>
+          <p class="tagline">Community assistance relay</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <span id="connection-status" class="status-badge offline" role="status" aria-live="polite">
+          Offline — local relay active
+        </span>
+        <nav aria-label="Primary">
+          <button id="nav-home" class="btn btn-ghost" aria-label="Home">Home</button>
+          <button id="nav-settings" class="btn btn-ghost" aria-label="Settings and accessibility">Settings</button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1" class="main-content">
+    <div id="app" aria-busy="true">Loading SaathiRelay…</div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p>
+      <strong>SaathiRelay</strong> works offline. Emergency requests are stored locally and relayed
+      between nearby devices via mesh broadcast. In a real deployment, Bluetooth/Wi‑Fi Direct extends reach.
+    </p>
+    <p class="footer-note">Not a substitute for calling official emergency services (112 / 911).</p>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
