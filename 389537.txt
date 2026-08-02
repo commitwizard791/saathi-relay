@@ -1,0 +1,33 @@
+---
+pid: 37316
+cwd: "C:\\Users\\Arpita Patil\\Projects\\saathi-relay"
+command: "python -m http.server 8080"
+title: "Start static file server for SaathiRelay"
+status: running  
+started_at: 2026-08-02T05:31:38.351Z
+running_for_ms: 1737715  
+---
+::1 - - [02/Aug/2026 11:01:42] "GET /index.html HTTP/1.1" 200 -
+::1 - - [02/Aug/2026 11:01:42] "GET /icons/icon-192.svg HTTP/1.1" 200 -
+::1 - - [02/Aug/2026 11:01:42] "GET /css/styles.css HTTP/1.1" 200 -
+::1 - - [02/Aug/2026 11:01:42] "GET /js/app.js HTTP/1.1" 200 -
+::1 - - [02/Aug/2026 11:01:42] "GET /js/db.js HTTP/1.1" 200 -
+::1 - - [02/Aug/2026 11:01:42] "GET /js/relay.js HTTP/1.1" 200 -
+::1 - - [02/Aug/2026 11:01:42] "GET /sw.js HTTP/1.1" 200 -
+::1 - - [02/Aug/2026 11:01:43] "GET / HTTP/1.1" 200 -
+::1 - - [02/Aug/2026 11:01:43] "GET /manifest.json HTTP/1.1" 200 -
+::1 - - [02/Aug/2026 11:01:43] "GET /icons/icon-512.svg HTTP/1.1" 200 -
+::1 - - [02/Aug/2026 11:02:57] "GET / HTTP/1.1" 304 -
+::1 - - [02/Aug/2026 11:02:57] "GET /css/styles.css HTTP/1.1" 200 -
+::1 - - [02/Aug/2026 11:02:57] "GET /icons/icon-192.svg HTTP/1.1" 304 -
+::1 - - [02/Aug/2026 11:02:57] "GET /js/app.js HTTP/1.1" 200 -
+::1 - - [02/Aug/2026 11:02:57] "GET /js/db.js HTTP/1.1" 304 -
+::1 - - [02/Aug/2026 11:02:57] "GET /js/relay.js HTTP/1.1" 304 -
+::1 - - [02/Aug/2026 11:02:59] "GET /sw.js HTTP/1.1" 304 -
+::1 - - [02/Aug/2026 11:15:03] "GET / HTTP/1.1" 304 -
+::1 - - [02/Aug/2026 11:15:03] "GET /css/styles.css HTTP/1.1" 304 -
+::1 - - [02/Aug/2026 11:15:03] "GET /icons/icon-192.svg HTTP/1.1" 304 -
+::1 - - [02/Aug/2026 11:15:03] "GET /js/app.js HTTP/1.1" 304 -
+::1 - - [02/Aug/2026 11:15:03] "GET /js/db.js HTTP/1.1" 304 -
+::1 - - [02/Aug/2026 11:15:03] "GET /js/relay.js HTTP/1.1" 304 -
+::1 - - [02/Aug/2026 11:15:05] "GET /sw.js HTTP/1.1" 304 -
